@@ -1,0 +1,46 @@
+.container {
+  padding: 40px;
+  font-family: Georgia, serif;
+}
+.top-line {
+  border: 1px solid black;
+  margin-bottom: 20px;
+}
+
+
+h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.form-row {
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+input {
+  margin-left: 10px;
+  padding: 6px;
+  width: 250px;
+  border: 1px solid black;
+  font-size: 16px;
+}
+
+button {
+  padding: 6px 15px;
+  font-size: 16px;
+  border: 1px solid black;
+  cursor: pointer;
+  background-color: white;
+}
+
+.result {
+  margin-top: 30px;
+  font-size: 28px;
+  font-weight: bold;
+}
