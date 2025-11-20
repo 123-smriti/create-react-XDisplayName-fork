@@ -11,3 +11,7 @@ function App() {
 }
 
 export default App;
+
+//debrief-2
+//https://reactrouter.com/6.30.1/routers/create-browser-router
+//https://codesandbox.io/p/sandbox/medify-slot-booking-app-ckxg48
